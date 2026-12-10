@@ -27,19 +27,20 @@ In the field of machine learning, such discussions are considered very important
 - 2009 - 2012 &emsp;&emsp; Student at Hansung Science High School
 
 ### Publications
-1. Guang Zhao, Xihaier Luo, Huan-Hsin Tseng, **Seungjun Lee**, Shinjae Yoo, Yihui Ren, and Wei Xu, Efficient Neural Field Learning via Adaptive Coverage and Focused Sampling, Advances in Neural Information Processing Systems, 2026.
-2. **Seungjun Lee**, Yeonju Go, Bjoern Schenke, Chun Shen, Yihui Ren, Jin Huang, and Maria Chamizo-Llatas, Efficient Surrogate Modeling for Fast Hydrodynamic Evolution of the Quark-Gluon Plasma, International Conference on Machine Learning Workshop on AI for Physics, 2026.
-3. Minju Jo, Woojin Cho, Uvini Balasuriya Mudiyanselage, **Seungjun Lee**, Noseong Park, Kookjin Lee, PDEfuncta: Spectrally-Aware Neural Representation for PDE Solution Modeling, Advances in Neural Information Processing Systems, 2025.
-4. David Keetae Park, Xihaier Luo, Guang Zhao, **Seungjun Lee**, Miruna Oprescu, Shinjae Yoo, SCENT: Robust Spatiotemporal Learning for Continuous Scientific Data via Scalable Conditional Neural Fields, International Conference on Machine Learning, 2025.
-5. Guang Zhao, Xihaier Luo, **Seungjun Lee**, Yihui Ren, Shinjae Yoo, Luke Van Roekel, Balu Nadiga, Sri Hari Krishna Narayanan, Yixuan Sun, and Wei Xu, Generalizable Implicit Neural Representations via Parameterized Latent Dynamics for Baroclinic Ocean Forecasting, International Conference on Learning Representations 2025 Tackling Climate Change with Machine Learning Workshop, 2025.
-6. Chanwoo Park, **Seungjun Lee**, Junghwan Park, Kyungjin Rim, Jihun Park, Seonggook Cho, Jongwook Jeon, and Hyunbo Cho, Large-Scale Training in Neural Compact Models for Accurate and Adaptable MOSFET Simulation, IEEE Journal of Electron Devices Society, 2024.
-7. **Seungjun Lee**, and Tail Oh, Inducing Point Operator Transformer: A Flexible and Scalable Architecture for Solving PDEs, AAAI Conference on Artificial Intelligence, 2024.
-8. **Seungjun Lee**, Mesh-Independent Operator Learning for Partial Differential Equations, International Conference on Machine Learning Workshop on AI for Science, 2022.
-9. **Seungjun Lee**, Haesang Yang, and Woojae Seong, Identifying Physical Law of Hamiltonian Systems via Meta-Learning, International Conference on Learning Representations, 2021.
-10. **Seungjun Lee**, Haesang Yang, Hwiyong Choi, and Woojae Seong, Zero-Shot Single-Microphone Sound Classification and Localization in a Building via the Synthesis of Unseen Features, IEEE Transactions on Multimedia, 2021.
-11. **Seungjun Lee**, and Woojae Seong, Meta-Learned Hamiltonian, Neural Information Processing Systems Workshop on Machine Learning and Physical Sciences, 2020.
-12. Hwiyong Choi, Haesang Yang, **Seungjun Lee**, and Woojae Seong, Type/position classification of inter-floor noise in residual buildings with a single microphone via supervised learning, IEEE European Signal Processing Conference, 2020.
-13. Hwiyong Choi, Haesang Yang, **Seungjun Lee**, and Woojae Seong, Classification of Inter-Floor Noise Type/Position Via Convolutional Neural Network-Based Supervised Learning, Applied Science, 2019.
+1. **Seungjun Lee**, Namhoon Kim, and Shinjae Yoo, Design-Space Analysis of Plug-and-Play Diffusion for PDE-Constrained Inverse Problems, Transactions on Machine Learning Research, 2026.
+2. Guang Zhao, Xihaier Luo, Huan-Hsin Tseng, **Seungjun Lee**, Shinjae Yoo, Yihui Ren, and Wei Xu, Efficient Neural Field Learning via Adaptive Coverage and Focused Sampling, Advances in Neural Information Processing Systems, 2026.
+3. **Seungjun Lee**, Yeonju Go, Bjoern Schenke, Chun Shen, Yihui Ren, Jin Huang, and Maria Chamizo-Llatas, Efficient Surrogate Modeling for Fast Hydrodynamic Evolution of the Quark-Gluon Plasma, International Conference on Machine Learning Workshop on AI for Physics, 2026.
+4. Minju Jo, Woojin Cho, Uvini Balasuriya Mudiyanselage, **Seungjun Lee**, Noseong Park, and Kookjin Lee, PDEfuncta: Spectrally-Aware Neural Representation for PDE Solution Modeling, Advances in Neural Information Processing Systems, 2025.
+5. David Keetae Park, Xihaier Luo, Guang Zhao, **Seungjun Lee**, Miruna Oprescu, and Shinjae Yoo, SCENT: Robust Spatiotemporal Learning for Continuous Scientific Data via Scalable Conditioned Neural Fields, International Conference on Machine Learning, 2025.
+6. Guang Zhao, Xihaier Luo, **Seungjun Lee**, Yihui Ren, Shinjae Yoo, Luke Van Roekel, Balu Nadiga, Sri Hari Krishna Narayanan, Yixuan Sun, and Wei Xu, Generalizable Implicit Neural Representations via Parameterized Latent Dynamics for Baroclinic Ocean Forecasting, International Conference on Learning Representations Workshop on Tackling Climate Change with Machine Learning, 2025.
+7. Chanwoo Park, **Seungjun Lee**, Junghwan Park, Kyungjin Rim, Jihun Park, Seonggook Cho, Jongwook Jeon, and Hyunbo Cho, Large-Scale Training in Neural Compact Models for Accurate and Adaptable MOSFET Simulation, IEEE Journal of the Electron Devices Society, 2024.
+8. **Seungjun Lee**, and Taeil Oh, Inducing Point Operator Transformer: A Flexible and Scalable Architecture for Solving PDEs, AAAI Conference on Artificial Intelligence, 2024.
+9. **Seungjun Lee**, Mesh-Independent Operator Learning for Partial Differential Equations, International Conference on Machine Learning Workshop on AI for Science, 2022.
+10. **Seungjun Lee**, Haesang Yang, and Woojae Seong, Identifying Physical Law of Hamiltonian Systems via Meta-Learning, International Conference on Learning Representations, 2021.
+11. **Seungjun Lee**, Haesang Yang, Hwiyong Choi, and Woojae Seong, Zero-Shot Single-Microphone Sound Classification and Localization in a Building via the Synthesis of Unseen Features, IEEE Transactions on Multimedia, 2021.
+12. **Seungjun Lee**, and Woojae Seong, Meta-Learned Hamiltonian, Neural Information Processing Systems Workshop on Machine Learning and the Physical Sciences, 2020.
+13. Hwiyong Choi, Haesang Yang, **Seungjun Lee**, and Woojae Seong, Type/position classification of inter-floor noise in residential buildings with a single microphone via supervised learning, IEEE European Signal Processing Conference, 2020.
+14. Hwiyong Choi, Haesang Yang, **Seungjun Lee**, and Woojae Seong, Classification of Inter-Floor Noise Type/Position Via Convolutional Neural Network-Based Supervised Learning, Applied Sciences, 2019.
 
 ### Academic Service
 ICLR (2025, 2026), ICML (2026), Neurips (2025, 2026), AAAI (2026), TMLR (2025)
